@@ -1,0 +1,378 @@
+/* OyunAtölyem: CSS düzenlemeleri sonraki aşamalarda eklenecek. */
+
+/* Sayfanın genel görünümü */
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+
+/* Görev kartlarının görünümü */
+.gorev-karti {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+
+
+/* Kaydet butonunun tasarımı */
+#kaydet-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Fare butonun üzerine geldiğinde */
+#kaydet-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Form alanları arasındaki boşluk */
+.form-alani {
+    margin-bottom: 16px;
+}
+
+/* Form içerisindeki gereksiz satır boşlukları */
+#gorev-formu br {
+    display: none;
+}
+
+
+
+
+/* Üst başlık alanı */
+header {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 24px;
+    text-align: center;
+    border-bottom: 4px solid #2563eb;
+}
+
+/* Ana başlık */
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Başlık açıklaması */
+header p {
+    margin: 8px 0 0;
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+
+/* Ana içerik alanı */
+main {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+
+
+/* Görev ekleme bölümü */
+#gorev-ekleme {
+    background-color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Görev ekleme bölümünün başlığı */
+#gorev-ekleme h2 {
+    margin-top: 0;
+}
+
+/* Form alanlarının başlıkları */
+.form-alani label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Form giriş alanları */
+.form-alani input,
+.form-alani select,
+.form-alani textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* Açıklama alanı */
+.form-alani textarea {
+    resize: vertical;
+}
+
+
+/* Mobil uyumlu tasarım */
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    main {
+        margin: 16px auto;
+        padding: 0 12px;
+    }
+
+    #gorev-ekleme {
+        padding: 16px;
+    }
+
+    .gorev-karti {
+        padding: 16px;
+    }
+
+    #kaydet-btn {
+        width: 100%;
+    }
+}
+
+
+/* Görev silme butonu */
+.sil-btn {
+    background-color: #dc2626;
+    color: #ffffff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.sil-btn:hover {
+    background-color: #b91c1c;
+}
+
+
+
+/* Düzenle butonu */
+.duzenle-btn {
+    background-color: #d97706;
+    color: #ffffff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 8px;
+    margin-left: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.duzenle-btn:hover {
+    background-color: #b45309;
+}
+
+/* İptal butonu */
+#iptal-btn {
+    background-color: #64748b;
+    color: #ffffff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#iptal-btn:hover {
+    background-color: #475569;
+}
+
+/* Mobil görünüm */
+@media (max-width: 768px) {
+    #iptal-btn {
+        width: 100%;
+    }
+}
+
+
+
+/* Görev durum etiketi */
+.durum-etiketi {
+    font-weight: bold;
+}
+
+/* Görev durum seçim menüsü */
+.durum-secimi {
+    padding: 8px 12px;
+    margin-left: 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: normal;
+    max-width: 100%;
+    cursor: pointer;
+}
+
+/* Durum menüsüne odaklanıldığında */
+.durum-secimi:focus {
+    border-color: #2563eb;
+    outline: 2px solid #bfdbfe;
+}
+
+
+
+/* Görev istatistikleri */
+#istatistikler {
+    margin-bottom: 24px;
+}
+
+/* İstatistik kartlarının yerleşimi */
+.istatistik-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+/* Ortak istatistik kartı tasarımı */
+.istatistik-karti {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.istatistik-karti h3 {
+    font-size: 15px;
+    margin: 0 0 12px;
+    color: #475569;
+}
+
+.istatistik-karti span {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* İstatistik renkleri */
+.toplam-karti span {
+    color: #2563eb;
+}
+
+.bekleyen-karti span {
+    color: #64748b;
+}
+
+.devam-karti span {
+    color: #d97706;
+}
+
+.tamamlanan-karti span {
+    color: #16a34a;
+}
+
+/* Tamamlanma oranı alanı */
+.ilerleme-alani {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.ilerleme-alani label {
+    font-weight: bold;
+}
+
+#tamamlanma-orani {
+    float: right;
+    color: #16a34a;
+    font-weight: bold;
+}
+
+#ilerleme-cubugu {
+    display: block;
+    width: 100%;
+    height: 14px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #e2e8f0;
+    accent-color: #16a34a;
+}
+
+#ilerleme-cubugu::-webkit-progress-bar {
+    background-color: #e2e8f0;
+}
+
+#ilerleme-cubugu::-webkit-progress-value {
+    background-color: #16a34a;
+}
+
+#ilerleme-cubugu::-moz-progress-bar {
+    background-color: #16a34a;
+}
+
+#ilerleme-aciklama {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* Mobil uyumlu istatistik kartları */
+@media (max-width: 768px) {
+
+    .istatistik-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .istatistik-karti {
+        padding: 16px;
+    }
+
+    .istatistik-karti span {
+        font-size: 28px;
+    }
+
+}

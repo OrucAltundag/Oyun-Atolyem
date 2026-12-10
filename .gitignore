@@ -1,0 +1,22 @@
+
+# Node.js paketleri
+node_modules/
+
+# Derleme dosyalari
+dist/
+
+# Ortam degiskenleri
+.env*
+!.env.example
+*.local
+
+# Log dosyalari
+*.log
+
+# Isletim sistemi dosyalari
+.DS_Store
+Thumbs.db
+
+# Editor dosyalari
+.vscode/
+.idea/
